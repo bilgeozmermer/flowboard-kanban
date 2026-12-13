@@ -2,8 +2,8 @@
 
 **Hazırlayan:** Bilge Nur ÖZMERMER 
 **Program:** Web Geliştirme; Yapay Zeka Proje Yönergesi  
-**Canlı Demo (Netlify):** `https://<site-adiniz>.netlify.app` *(Yayına aldıktan sonra güncelleyin)*  
-**GitHub Deposu:** `https://github.com/bilgeozmermer/flowboard-kanban` 
+**Canlı Demo (Netlify):** https://flowboardkanban.netlify.app  
+**GitHub Deposu:** https://github.com/bilgeozmermer/flowboard-kanban 
 
 ## Proje Açıklaması
 **FlowBoard Kanban**, proje ve görev süreçlerini **Planlandı**, **Devam Ediyor** ve **Tamamlandı** olmak üzere üç sütunlu modern bir Kanban akışında yönetmeyi sağlayan, **React + Vite + Tailwind CSS** tabanlı bir web uygulamasıdır. Tüm görevler tarayıcı `LocalStorage` katmanında kalıcı olarak saklanır; sayfa yenilense dahi veri kaybı yaşanmaz.
