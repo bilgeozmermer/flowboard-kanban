@@ -1,6 +1,6 @@
 # FlowBoard Kanban — Akıllı Görev ve Proje Takip Panosu
 
-**Hazırlayan:** Bilge Nur  
+**Hazırlayan:** Bilge Nur ÖZMERMER 
 **Program:** Web Geliştirme; Yapay Zeka Proje Yönergesi  
 **Canlı Demo (Netlify):** `https://<site-adiniz>.netlify.app` *(Yayına aldıktan sonra güncelleyin)*  
 **GitHub Deposu:** `https://github.com/<kullanici-adiniz>/flowboard-kanban` *(Depo açtıktan sonra güncelleyin)*
